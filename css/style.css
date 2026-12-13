@@ -1,7 +1,7 @@
-/* Font (must stay at the very top of the file) */
+
 @import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;700&display=swap');
 
-/* ---------- Reset and page basics ---------- */
+
 * {
     box-sizing: border-box;
     margin: 0;
@@ -15,7 +15,7 @@ body {
     line-height: 1.6;
 }
 
-/* ---------- Header, nav, footer ---------- */
+
 header {
     display: flex;
     justify-content: space-between;
@@ -42,7 +42,7 @@ nav a {
     border-radius: 6px;
 }
 
-/* Hover effect for nav links */
+
 nav a:hover {
     background-color: #3b5bdb;
     color: white;
@@ -55,14 +55,14 @@ footer {
     margin-top: 40px;
 }
 
-/* ---------- Main area ---------- */
+
 main {
     max-width: 1000px;
     margin: 0 auto;
     padding: 30px 20px;
 }
 
-/* ---------- Home page: hero and button ---------- */
+
 .hero {
     text-align: center;
     padding: 40px 20px;
@@ -104,7 +104,7 @@ main {
     background-color: #e8703f;
 }
 
-/* ---------- About page ---------- */
+
 .about {
     max-width: 700px;
     margin: 0 auto;
@@ -127,7 +127,7 @@ main {
     margin-bottom: 8px;
 }
 
-/* ---------- Services page: cards with Flexbox ---------- */
+
 .projects {
     display: flex;
     flex-wrap: wrap;
@@ -169,7 +169,7 @@ main {
     box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
 }
 
-/* ---------- Skills table ---------- */
+
 .skills-table {
     margin-top: 40px;
 }
@@ -202,7 +202,7 @@ tr:nth-child(even) td {
     background-color: #f3f6fd;
 }
 
-/* ---------- Gallery page: Grid ---------- */
+
 .gallery {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -240,7 +240,7 @@ tr:nth-child(even) td {
     transform: scale(1.03);
 }
 
-/* ---------- Contact page: form ---------- */
+
 .contact {
     max-width: 600px;
     margin: 0 auto;
@@ -300,8 +300,7 @@ button:hover {
     background-color: #2f48b0;
 }
 
-/* ---------- Responsive: tablets and phones ---------- */
-/* Keep these at the very bottom so they override the rules above */
+
 @media (max-width: 768px) {
 
     header {
